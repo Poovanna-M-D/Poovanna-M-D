@@ -1,6 +1,6 @@
 ### Hi, I'm Poovanna M D
 
-I have around 3.5 years of experience, starting as a Junior Support Engineer and currently working as a Platform Operations Specialist. I'm now moving into cloud security, building my AWS skills hands-on, one project at a time, and documenting each one here.
+I have around 3.6 years of experience, starting as a Junior Support Engineer and currently working as a Platform Operations Specialist. I'm now moving into cloud security, building my AWS skills hands-on, one project at a time, and documenting each one here.
 
 Every project below runs in my own AWS account: I break something on purpose, or find a way in, then fix it and write up what I learned.
 
